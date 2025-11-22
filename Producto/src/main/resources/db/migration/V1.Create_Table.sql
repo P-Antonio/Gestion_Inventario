@@ -1,0 +1,7 @@
+CREATE TABLE productos(
+id Long AUTO_INCREMENT,
+marca VARCHAR (20) NOT NULL,
+talla VARCHAR (4) NOT NULL,
+color VARCHAR (10) NOT NULL,
+PRIMARY KEY (id)
+);

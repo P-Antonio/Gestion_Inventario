@@ -1,0 +1,10 @@
+com\Keycloak\Oauth2\SecurityOuth2Application.class
+com\Keycloak\Oauth2\Controller\KeycloakController.class
+com\Keycloak\Oauth2\Config\JWTAuthenticationConverter.class
+com\Keycloak\Oauth2\Config\SecurityConfig.class
+com\Keycloak\Oauth2\Service\IKeycloakService.class
+com\Keycloak\Oauth2\Controller\UserDTO.class
+com\Keycloak\Oauth2\Config\JwtConverterProperties.class
+com\Keycloak\Oauth2\Controller\TestController.class
+com\Keycloak\Oauth2\Service\Impl\KeycloakImpl.class
+com\Keycloak\Oauth2\Util\KeycloackProvider.class

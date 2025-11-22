@@ -1,0 +1,5 @@
+CREATE TABLE empresas(
+NIT Long (20) NOT NULL,
+Nombre_Empresa VARCHAR (40) NOT NULL,
+PRIMARY KEY (NIT)
+)

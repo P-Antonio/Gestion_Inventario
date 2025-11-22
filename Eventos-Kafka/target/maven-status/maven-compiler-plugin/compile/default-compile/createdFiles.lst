@@ -1,0 +1,4 @@
+com\Kafka\Eventos\Config\KafkaProducerConfig.class
+com\Kafka\Eventos\Events\TipoEvento.class
+com\Kafka\Eventos\Config\KafkaConsumerConfig.class
+com\Kafka\Eventos\ventas\ProductoVendidoDTO.class

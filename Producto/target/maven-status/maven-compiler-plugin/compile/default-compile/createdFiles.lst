@@ -1,0 +1,10 @@
+com\Project\Web\Entity\Producto.class
+com\Project\Web\DTO\ActualuzarProducto.class
+com\Project\Web\Controller\ProductoController.class
+com\Project\Web\Repository\ProductoRepository.class
+com\Project\Web\Service\ProductoIMP.class
+com\Project\Web\DTO\DatosProducto.class
+com\Project\Web\Entity\Producto$ProductoBuilder.class
+com\Project\Web\MyGranProyectoApplication.class
+com\Project\Web\Service\IProductoService.class
+com\Project\Web\DTO\CrearProducto.class
